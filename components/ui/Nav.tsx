@@ -1,9 +1,11 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { useUI } from './UIProvider'
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
+  const { openWaitlist, setMobileMenuOpen } = useUI()
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 60)
@@ -18,6 +20,7 @@ export default function Nav() {
         <span className="dot" />
         Mosaic
       </a>
+
       <div className="nav-links">
         <a href="#how">How it works</a>
         <a href="#properties">Properties</a>
@@ -25,9 +28,21 @@ export default function Nav() {
         <a href="#roadmap">Roadmap</a>
         <a href="#faq">FAQ</a>
       </div>
-      <a href="#properties" className="btn nav-cta">
-        Browse Properties <span className="arrow">→</span>
-      </a>
+
+      <div className="nav-right">
+        <button className="btn nav-cta" onClick={() => openWaitlist()}>
+          Get early access <span className="arrow">→</span>
+        </button>
+        <button
+          className="hamburger"
+          aria-label="Open menu"
+          onClick={() => setMobileMenuOpen(true)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
     </nav>
   )
 }

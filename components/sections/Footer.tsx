@@ -1,31 +1,42 @@
 'use client'
 
+import { useState } from 'react'
+import { useUI } from '@/components/ui/UIProvider'
+
 export default function Footer() {
+  const [email, setEmail] = useState('')
+  const { showToast } = useUI()
+
+  const handleSubscribe = (e: React.FormEvent) => {
+    e.preventDefault()
+    if (!email.includes('@')) { showToast('Please enter a valid email address.'); return }
+    showToast('Subscribed — welcome to The Mosaic Letter.')
+    setEmail('')
+  }
+
   return (
     <footer className="footer">
       <div className="tiles-cluster footer-tiles" aria-hidden="true">
-        {Array.from({ length: 24 }).map((_, i) => (
-          <span key={i} />
-        ))}
+        {Array.from({ length: 24 }).map((_, i) => <span key={i} />)}
       </div>
 
       <div className="container">
         {/* Newsletter */}
         <div className="footer-newsletter">
-          <h2>
-            The <em>Mosaic Letter.</em>
-          </h2>
+          <h2>The <em>Mosaic Letter.</em></h2>
           <div className="form-block">
             <p>
               A monthly note from Baku — new listings, market notes from the
-              Caucasus and Türkiye, regulatory updates. No spam, unsubscribe in
-              one click.
+              Caucasus and Türkiye, regulatory updates. No spam, unsubscribe in one click.
             </p>
-            <form
-              className="footer-form"
-              onSubmit={(e) => e.preventDefault()}
-            >
-              <input type="email" placeholder="your@email.com" aria-label="Email address" />
+            <form className="footer-form" onSubmit={handleSubscribe}>
+              <input
+                type="email"
+                placeholder="your@email.com"
+                aria-label="Email address"
+                value={email}
+                onChange={e => setEmail(e.target.value)}
+              />
               <button type="submit">Subscribe →</button>
             </form>
           </div>
@@ -34,10 +45,7 @@ export default function Footer() {
         {/* Footer columns */}
         <div className="footer-cols">
           <div className="footer-brand">
-            <div className="wordmark">
-              <span className="dot" />
-              Mosaic
-            </div>
+            <div className="wordmark"><span className="dot" /> Mosaic</div>
             <p>
               Tokenized real estate for the Caucasus &amp; Türkiye — fractional
               ownership, on-chain settlement, monthly USDC yield. Built in Baku.
@@ -89,7 +97,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom bar */}
         <div className="footer-bottom">
           <span>© 2026 Mosaic Holdings DIFC Ltd. All rights reserved.</span>
           <div className="links">
@@ -100,7 +107,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Legal disclaimer */}
         <div className="footer-disclaimer">
           Mosaic Holdings DIFC Ltd is licensed by the Virtual Assets Regulatory
           Authority (VARA) under VASP license 2024-0387. Tokenized property

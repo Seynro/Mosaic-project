@@ -8,13 +8,30 @@ export const properties = [
     caption: 'Sea Breeze Resort · Nardaran beach',
     description:
       "A 38-floor seafront tower on Baku's Caspian coast — concierge service, marina access, and stabilized 92% occupancy across 2024.",
+    longDescription:
+      "Sea Breeze Residences is a flagship project on Baku's Nardaran coastline. The 38-floor tower offers panoramic Caspian views, a full concierge team, private marina access, and resort-grade amenities. All 240 units are fully furnished to a 5-star specification. The property is managed by Sea Breeze Management Co. under a long-term operator agreement with capped fee structure.",
     token: '$50',
     apy: '7.1%',
+    apyNum: 7.1,
     term: '5y',
     subscribed: 67,
     raised: '$1.34M',
     total: '$2M',
+    totalNum: 2000000,
     status: 'Live',
+    sqft: 1200,
+    occupancyRate: '92%',
+    propertyType: 'Residential',
+    launchDate: 'Jan 2025',
+    managedBy: 'Sea Breeze Management Co.',
+    address: 'Nardaran Hwy, Sabunchu, Baku AZ-1078',
+    highlights: ['Caspian seafront · Marina access', '38 floors · 240 units', 'VARA bankruptcy-remote SPV', "Lloyd's title + yield insurance"],
+    documents: [
+      { name: 'Offering Memorandum', size: '2.4 MB' },
+      { name: 'Due Diligence Report', size: '4.1 MB' },
+      { name: 'SPV Structure Diagram', size: '0.8 MB' },
+      { name: 'Insurance Certificate', size: '1.2 MB' },
+    ],
   },
   {
     id: 'white-city',
@@ -25,13 +42,30 @@ export const properties = [
     caption: 'White City Tower · Nizami District',
     description:
       "Mixed-use commercial in Baku's regenerated industrial quarter — anchored by international tenants on 7-year leases. Dollar-denominated rents.",
+    longDescription:
+      "White City Tower anchors Baku's ambitious White City regeneration district — a 350-hectare urban renewal project modelled on London Docklands. The 22-floor mixed-use tower is 88% leased to international tenants including two embassies, a regional bank, and a co-working operator, all on USD-denominated leases of 5–9 years. Capital appreciation potential is strong as the district matures.",
     token: '$50',
     apy: '6.8%',
+    apyNum: 6.8,
     term: '7y',
     subscribed: 41,
     raised: '$0.82M',
     total: '$2M',
+    totalNum: 2000000,
     status: 'Live',
+    sqft: 950,
+    occupancyRate: '88%',
+    propertyType: 'Commercial',
+    launchDate: 'Feb 2025',
+    managedBy: 'White City Partners LLC',
+    address: 'White City Blvd, Nizami, Baku AZ-1010',
+    highlights: ['USD-denominated leases only', '22 floors · Grade A office', 'Embassy-grade security fit-out', 'Ground-floor retail + F&B'],
+    documents: [
+      { name: 'Offering Memorandum', size: '3.1 MB' },
+      { name: 'Tenant Register', size: '1.8 MB' },
+      { name: 'SPV Structure Diagram', size: '0.9 MB' },
+      { name: 'Valuation Report', size: '2.6 MB' },
+    ],
   },
   {
     id: 'tbilisi-heights',
@@ -42,15 +76,34 @@ export const properties = [
     caption: 'Tbilisi Heights · Vake hillside',
     description:
       '28 boutique residences on the Vake hillside — short-term rental optimized, managed by a top-quartile operator across the Caucasus market.',
+    longDescription:
+      "Tbilisi Heights is a curated collection of 28 boutique residences on the Vake hillside — Tbilisi's most prestigious residential address. The property is purpose-built for short-term rental and managed by Vake Property Group, whose portfolio averages 87% occupancy year-round. Foreign buyer activity in Tbilisi tripled after 2022, driving a 23% price appreciation in the Vake district in 2024.",
     token: '$50',
     apy: '6.5%',
+    apyNum: 6.5,
     term: '5y',
     subscribed: 89,
     raised: '$1.78M',
     total: '$2M',
+    totalNum: 2000000,
     status: 'Live',
+    sqft: 1100,
+    occupancyRate: '87%',
+    propertyType: 'Residential',
+    launchDate: 'Jun 2025',
+    managedBy: 'Vake Property Group',
+    address: 'Vake Hillside, Tbilisi 0162, Georgia',
+    highlights: ['Vake district · premium hillside', '28 boutique units · STR-optimised', "87% avg occupancy (operator's portfolio)", '+23% Vake price appreciation (2024)'],
+    documents: [
+      { name: 'Offering Memorandum', size: '2.8 MB' },
+      { name: 'Due Diligence Report', size: '3.5 MB' },
+      { name: 'SPV Structure Diagram', size: '0.7 MB' },
+      { name: 'STR Operator Agreement', size: '1.4 MB' },
+    ],
   },
 ]
+
+export type Property = (typeof properties)[0]
 
 export const stats = [
   {

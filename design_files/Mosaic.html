@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mosaic — Tokenized Real Estate for the Caucasus & Türkiye</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================ NAV ============================================ -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-brand"><span class="dot"></span> Mosaic</a>
+  <div class="nav-links">
+    <a href="#how">How it works</a>
+    <a href="#properties">Properties</a>
+    <a href="#why">Why Mosaic</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a href="#properties" class="btn nav-cta">Browse Properties <span class="arrow">→</span></a>
+</nav>
+
+<!-- ============================================ HERO ============================================ -->
+<header class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-grain"></div>
+
+  <div class="tiles-cluster hero-tile-accent" aria-hidden="true">
+    <span></span><span></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span>
+    <span style="opacity:0.4"></span><span></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span>
+    <span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span><span></span><span style="opacity:0.7"></span><span></span>
+  </div>
+
+  <div class="hero-caption">
+    <div>Flame Towers — Baku</div>
+    <div class="dim">Golden hour · 40.3777° N</div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-meta">
+      <span class="eyebrow">Est. Baku · 2025</span>
+      <span class="divider"></span>
+      <span class="small">VARA Regulated · Dubai Law</span>
+    </div>
+
+    <h1 class="hero-wordmark">M<em>o</em>saic</h1>
+
+    <p class="hero-tag">Tokenized real estate for the Caucasus &amp; Türkiye.</p>
+    <p class="hero-sub">Own a piece of Baku, Tbilisi, and Istanbul — fractional title held in regulated SPVs, settled on-chain, distributed monthly in USDC. Starting at $50.</p>
+
+    <div class="hero-ctas">
+      <a href="#properties" class="btn btn-primary">Browse Properties <span class="arrow">→</span></a>
+      <a href="#how" class="btn btn-ghost-light">Learn How It Works</a>
+    </div>
+  </div>
+
+  <div class="hero-bottom-bar">
+    <div class="col">
+      <span><strong>3</strong> Cities</span>
+      <span><strong>12</strong> Active Listings</span>
+      <span><strong>$2.4M</strong> Tokenized to date</span>
+    </div>
+    <div class="col">
+      <span>Scroll to explore</span>
+      <span>↓</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================ HOW IT WORKS ============================================ -->
+<section class="how" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps from <em style="font-style:italic;color:var(--terracotta)">capital</em> to <em style="font-style:italic;color:var(--terracotta)">claim.</em></h2>
+      <p>Every property is held in a regulated single-purpose vehicle, divided into 20,000 transferable shares, and pays its rental yield to your wallet — automatically, every month.</p>
+    </div>
+
+    <div class="how-grid reveal">
+      <div class="how-step">
+        <div class="num">01 / Custody <span style="font-family:var(--mono);font-style:normal"></span></div>
+        <div class="icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2">
+            <rect x="4" y="10" width="20" height="14" />
+            <path d="M8 10V7a6 6 0 0112 0v3" />
+            <rect x="13" y="15" width="2" height="5" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+        <h3>Property held in a regulated <em>SPV.</em></h3>
+        <p>Each asset sits inside its own special-purpose vehicle, audited quarterly and registered under VARA — the Virtual Assets Regulatory Authority. Title is real, off-chain, and separable from Mosaic itself.</p>
+        <div class="meta"><span>VARA · Dubai Law</span><span>Bankruptcy remote</span></div>
+      </div>
+
+      <div class="how-step">
+        <div class="num">02 / Tokenize</div>
+        <div class="icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2">
+            <rect x="3" y="3" width="9" height="9" />
+            <rect x="16" y="3" width="9" height="9" />
+            <rect x="3" y="16" width="9" height="9" />
+            <rect x="16" y="16" width="9" height="9" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+        <h3>Divided into <em>20,000</em> on-chain shares.</h3>
+        <p>Each property is fractionalized into ERC-3643 permissioned tokens, priced from $50. KYC-gated, instantly transferable on the Mosaic secondary market — and verifiable forever on Polygon.</p>
+        <div class="meta"><span>ERC-3643 · Polygon</span><span>$50 minimum</span></div>
+      </div>
+
+      <div class="how-step">
+        <div class="num">03 / Earn</div>
+        <div class="icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="14" cy="14" r="10" />
+            <path d="M14 8v12M10 11h6a2 2 0 010 4h-4a2 2 0 000 4h6" />
+          </svg>
+        </div>
+        <h3>Monthly <em>USDC yield,</em> on-chain.</h3>
+        <p>Net rental income — after maintenance and the regulated trustee — flows directly to token holders in USDC, on the first business day of every month. No claim forms. No middlemen.</p>
+        <div class="meta"><span>USDC · Auto-distribute</span><span>Monthly</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ PROPERTIES ============================================ -->
+<section class="properties" id="properties">
+  <div class="container">
+    <div class="properties-head reveal">
+      <div>
+        <span class="eyebrow" style="display:flex;align-items:center;gap:12px;margin-bottom:18px"><span style="width:8px;height:8px;background:var(--terracotta);display:inline-block"></span> Featured properties</span>
+        <h2>Buildings worth <em style="font-style:italic;color:var(--terracotta)">owning a piece of.</em></h2>
+      </div>
+      <div class="right">
+        <span class="mono">Listings · live</span>
+        <strong>03 of 12</strong>
+      </div>
+    </div>
+
+    <div class="property-grid reveal">
+      <!-- Card 1 -->
+      <article class="property-card">
+        <div class="property-img baku" data-caption="Sea Breeze Resort · Nardaran beach">
+          <div class="property-chip"><span class="pin"></span> Baku · AZ</div>
+          <div class="property-status">Live</div>
+        </div>
+        <div class="property-body">
+          <div class="property-title serif">Sea Breeze <em>Residences</em></div>
+          <p class="property-desc">A 38-floor seafront tower on Baku's Caspian coast — concierge service, marina access, and stabilized 92% occupancy across 2024.</p>
+          <div class="property-stats">
+            <div class="property-stat"><div class="label">Token</div><div class="value">$50</div></div>
+            <div class="property-stat"><div class="label">APY</div><div class="value accent">7.1%</div></div>
+            <div class="property-stat"><div class="label">Term</div><div class="value">5y</div></div>
+          </div>
+          <div class="property-progress">
+            <span>67% subscribed</span>
+            <div class="bar"><span style="width:67%"></span></div>
+            <span>$1.34M / $2M</span>
+          </div>
+          <div class="property-cta">View details <span class="arrow">→</span></div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="property-card">
+        <div class="property-img whitecity" data-caption="White City Tower · Nizami District">
+          <div class="property-chip"><span class="pin"></span> Baku · AZ</div>
+          <div class="property-status">Live</div>
+        </div>
+        <div class="property-body">
+          <div class="property-title serif">White City <em>Tower</em></div>
+          <p class="property-desc">Mixed-use commercial in Baku's regenerated industrial quarter — anchored by international tenants on 7-year leases. Dollar-denominated rents.</p>
+          <div class="property-stats">
+            <div class="property-stat"><div class="label">Token</div><div class="value">$50</div></div>
+            <div class="property-stat"><div class="label">APY</div><div class="value accent">6.8%</div></div>
+            <div class="property-stat"><div class="label">Term</div><div class="value">7y</div></div>
+          </div>
+          <div class="property-progress">
+            <span>41% subscribed</span>
+            <div class="bar"><span style="width:41%"></span></div>
+            <span>$0.82M / $2M</span>
+          </div>
+          <div class="property-cta">View details <span class="arrow">→</span></div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="property-card">
+        <div class="property-img tbilisi" data-caption="Tbilisi Heights · Vake hillside">
+          <div class="property-chip"><span class="pin"></span> Tbilisi · GE</div>
+          <div class="property-status">Live</div>
+        </div>
+        <div class="property-body">
+          <div class="property-title serif">Tbilisi <em>Heights</em></div>
+          <p class="property-desc">28 boutique residences on the Vake hillside — short-term rental optimized, managed by a top-quartile operator across the Caucasus market.</p>
+          <div class="property-stats">
+            <div class="property-stat"><div class="label">Token</div><div class="value">$50</div></div>
+            <div class="property-stat"><div class="label">APY</div><div class="value accent">6.5%</div></div>
+            <div class="property-stat"><div class="label">Term</div><div class="value">5y</div></div>
+          </div>
+          <div class="property-progress">
+            <span>89% subscribed</span>
+            <div class="bar"><span style="width:89%"></span></div>
+            <span>$1.78M / $2M</span>
+          </div>
+          <div class="property-cta">View details <span class="arrow">→</span></div>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top:48px;display:flex;justify-content:center" class="reveal">
+      <a href="#" class="btn btn-ghost-dark">View all 12 listings <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ WHY MOSAIC ============================================ -->
+<section class="why" id="why">
+  <div class="tiles-cluster why-mosaic-bg" aria-hidden="true">
+    <!-- 8 cols x 6 rows -->
+    <span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.7"></span><span style="opacity:0.2"></span><span></span><span style="opacity:0.5"></span><span></span>
+    <span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.8"></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.5"></span>
+    <span></span><span style="opacity:0.7"></span><span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.6"></span><span style="opacity:0.3"></span><span></span>
+    <span style="opacity:0.5"></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.7"></span><span style="opacity:0.4"></span>
+    <span></span><span style="opacity:0.4"></span><span style="opacity:0.7"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span><span></span><span style="opacity:0.6"></span>
+    <span style="opacity:0.3"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.7"></span><span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.3"></span>
+  </div>
+
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Mosaic</span>
+      <h2>Built for trust, <span style="font-style:italic;color:var(--terracotta)">not for hype.</span></h2>
+      <p>Tokenization solves the plumbing. The harder problem is integrity — regulation, custody, recourse, and a board that answers to its holders. Four pillars hold up the platform.</p>
+    </div>
+
+    <div class="why-grid reveal">
+      <div class="pillar">
+        <div class="num">01</div>
+        <div class="icon-box">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path d="M11 2L3 5v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V5l-8-3z"/>
+            <path d="M8 11l2.5 2.5L15 9" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>VARA-regulated under Dubai law.</h3>
+        <p>Mosaic operates under a Virtual Asset Service Provider license. Every SPV is bankruptcy-remote and externally audited. Disputes settle in DIFC courts.</p>
+        <div class="footnote">VASP-2024-0387</div>
+      </div>
+
+      <div class="pillar">
+        <div class="num">02</div>
+        <div class="icon-box">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.3">
+            <rect x="3" y="6" width="16" height="12"/>
+            <path d="M3 10h16"/>
+            <circle cx="11" cy="14" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <h3>Embedded property insurance.</h3>
+        <p>Each asset is covered by a Lloyd's-syndicated policy for fire, structural and rental loss. Premiums are paid by the SPV — never by token holders out-of-pocket.</p>
+        <div class="footnote">Lloyd's of London</div>
+      </div>
+
+      <div class="pillar">
+        <div class="num">03</div>
+        <div class="icon-box">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.3">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M11 3v16M3 11h16" stroke-dasharray="2 2"/>
+            <circle cx="11" cy="11" r="2" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <h3>On-chain governance.</h3>
+        <p>Major decisions — refinancing, sale, capex — go to a token-weighted vote. Quorum and supermajority rules are enforced in the smart contract, not a boardroom.</p>
+        <div class="footnote">1 token · 1 vote</div>
+      </div>
+
+      <div class="pillar">
+        <div class="num">04</div>
+        <div class="icon-box">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.3">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="M11 7v8M8 9l3-2 3 2M8 13l3 2 3-2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Monthly USDC yield.</h3>
+        <p>Distributions hit your wallet on the first business day of each month — no portals, no delays, no FX. Settle into fiat, hold the stablecoin, or compound back in.</p>
+        <div class="footnote">Auto · gas-sponsored</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ STATS BAND ============================================ -->
+<section class="stats" id="stats">
+  <div class="tiles-cluster stats-tile-bg" aria-hidden="true">
+    <!-- ~12 cols × 4 rows -->
+    <span></span><span style="opacity:0.5"></span><span></span><span style="opacity:0.7"></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span>
+    <span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.7"></span><span style="opacity:0.5"></span><span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span>
+    <span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span><span style="opacity:0.7"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span><span></span><span style="opacity:0.6"></span>
+    <span style="opacity:0.3"></span><span></span><span style="opacity:0.5"></span><span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.6"></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.5"></span><span style="opacity:0.2"></span><span></span>
+  </div>
+
+  <div class="container">
+    <div class="stats-head reveal">
+      <div>
+        <span class="eyebrow" style="margin-bottom:18px;display:block">Market in motion</span>
+        <h2>A category being <em>built</em> in real time.</h2>
+      </div>
+      <p>Tokenized real-world assets are moving from pilot programs to a base layer of global capital markets. Mosaic enters this market regionally focused, fully regulated, and yield-paying from day one.</p>
+    </div>
+
+    <div class="stats-row reveal">
+      <div class="stat">
+        <div class="label"><span>01 / Today</span><span>2024</span></div>
+        <div class="value"><span class="count" data-target="20" data-suffix="">0</span><span class="unit">B USD</span></div>
+        <div class="desc">Tokenized real estate already on-chain across permissioned platforms.</div>
+        <div class="source">Source · BCG / RWA.xyz</div>
+      </div>
+
+      <div class="stat">
+        <div class="label"><span>02 / Forecast</span><span>2035</span></div>
+        <div class="value"><span class="count" data-target="4" data-suffix="">0</span><span class="unit">T USD</span></div>
+        <div class="desc">Conservative case for the global tokenized real-estate market by 2035.</div>
+        <div class="source">Source · Boston Consulting Group</div>
+      </div>
+
+      <div class="stat">
+        <div class="label"><span>03 / Audience</span><span>Diaspora + GCC</span></div>
+        <div class="value"><span class="count" data-target="12" data-suffix="">0</span><span class="unit">M+</span></div>
+        <div class="desc">Investors with regional ties to the Caucasus or Türkiye — Mosaic's primary market.</div>
+        <div class="source">Source · UN diaspora data, 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ INVESTOR TYPES ============================================ -->
+<section class="investors" id="investors">
+  <div class="container">
+    <div class="investors-head reveal">
+      <div class="left">
+        <span class="eyebrow" style="margin-bottom:18px;display:block">Who buys in</span>
+        <h2>People buy not for yield, <em>but for connection.</em></h2>
+      </div>
+      <div class="quote">A return is a return anywhere. Owning a piece of where you're <em>from</em> — that's something else.</div>
+    </div>
+
+    <div class="investor-grid reveal">
+      <div class="investor-card">
+        <div class="investor-portrait diaspora"><div class="caption">Diaspora · Berlin, London, Toronto</div></div>
+        <div class="investor-num"><span>01</span><span>~6.2M people</span></div>
+        <h3>Diaspora <em>investors.</em></h3>
+        <p>Azerbaijani, Georgian, and Turkish citizens living abroad — sending capital back home, but tired of opaque deals, FX friction, and family middlemen. Mosaic gives them clean title, monthly USDC, and a wallet they already use.</p>
+        <div class="investor-tag"><span>Avg ticket · $480</span><span>Repeat buyer</span></div>
+      </div>
+
+      <div class="investor-card alt">
+        <div class="investor-portrait gcc"><div class="caption">GCC HNW · Dubai, Riyadh, Doha</div></div>
+        <div class="investor-num"><span>02</span><span>HNW &amp; family offices</span></div>
+        <h3>GCC <em>HNW.</em></h3>
+        <p>Gulf high-net-worth and family offices already deploying into Türkiye and the Caucasus — looking for VARA-regulated rails, fractional sizing for thesis-testing, and a counterparty that understands the region.</p>
+        <div class="investor-tag"><span>Avg ticket · $40K</span><span>Long horizon</span></div>
+      </div>
+
+      <div class="investor-card">
+        <div class="investor-portrait crypto"><div class="caption">RWA crypto · global</div></div>
+        <div class="investor-num"><span>03</span><span>On-chain native</span></div>
+        <h3>RWA crypto <em>natives.</em></h3>
+        <p>Wallet-first investors rotating from yield farms into real-world assets. They want auditable cap tables, on-chain governance, and a yield curve that doesn't depend on token incentives. Mosaic ships all three.</p>
+        <div class="investor-tag"><span>Avg ticket · $2.1K</span><span>USDC native</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ ROADMAP ============================================ -->
+<section class="roadmap" id="roadmap">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Roadmap</span>
+      <h2>Five years, <em style="font-style:italic;color:var(--terracotta)">three cities,</em> one mosaic.</h2>
+      <p>Mosaic is built city-by-city, asset-by-asset. We expand only as fast as our regulatory licenses, asset pipeline, and operator quality allow.</p>
+    </div>
+
+    <div class="roadmap-grid reveal">
+      <div class="roadmap-line"></div>
+      <div class="roadmap-row">
+        <div class="roadmap-step done">
+          <span class="marker"></span>
+          <div class="year">2025</div>
+          <div class="phase">Year 01 · Launch</div>
+          <h4>Baku flagship.</h4>
+          <p>VARA license. Sea Breeze + White City listings. First $5M tokenized.</p>
+        </div>
+        <div class="roadmap-step now">
+          <span class="marker"></span>
+          <div class="year">2026</div>
+          <div class="phase">Year 02 · Expand</div>
+          <h4>Tbilisi opens.</h4>
+          <p>Georgian SPV framework. Secondary market goes live. 12 listings active.</p>
+        </div>
+        <div class="roadmap-step">
+          <span class="marker"></span>
+          <div class="year">2027</div>
+          <div class="phase">Year 03 · Türkiye</div>
+          <h4>Istanbul launch.</h4>
+          <p>CMB-aligned structure. Crossing $50M AUM. Diaspora app v2.</p>
+        </div>
+        <div class="roadmap-step">
+          <span class="marker"></span>
+          <div class="year">2028</div>
+          <div class="phase">Year 04 · Depth</div>
+          <h4>Yield products.</h4>
+          <p>Portfolio tokens. USDC vaults. Institutional onboarding desk.</p>
+        </div>
+        <div class="roadmap-step">
+          <span class="marker"></span>
+          <div class="year">2029</div>
+          <div class="phase">Year 05 · Reach</div>
+          <h4>Pan-regional platform.</h4>
+          <p>$500M AUM. 6 cities. Mosaic governance fully community-led.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ FAQ ============================================ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <aside class="faq-aside reveal">
+        <span class="eyebrow">Frequently asked</span>
+        <h2>The fine print, <em>plainly.</em></h2>
+        <p>Tokenized real estate is new — and the right questions are the ones about regulation, recourse, and what happens when things go sideways. Here are the answers we get most.</p>
+        <div class="faq-contact">
+          Still unsure? Talk to our investor relations desk —
+          <strong>investors@mosaic.capital</strong>
+        </div>
+      </aside>
+
+      <div class="faq-list reveal">
+        <div class="faq-item open">
+          <div class="faq-q"><span class="q-num">01</span><span class="q-text">How is Mosaic regulated?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">Mosaic operates as a VARA-licensed Virtual Asset Service Provider, headquartered in the DIFC and governed by Dubai law. Each property sits in a bankruptcy-remote SPV with quarterly audits by a Big Four firm. Disputes are resolved in DIFC courts, with English-language arbitration as a fallback.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">02</span><span class="q-text">How are yields generated and paid out?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">Net rental income — after maintenance, the regulated trustee, and a 1.25% Mosaic management fee — is converted to USDC and distributed to token holders on the first business day of every month. Yields shown are projected; actuals are published on each property's dashboard.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">03</span><span class="q-text">What are the real risks?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">Vacancy, FX volatility (rents are USD-denominated where possible, but not always), operator underperformance, and regulatory change in the host country. Property value can fall. Yields can be paused. Each listing's risk memo details the specific mitigants.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">04</span><span class="q-text">What does the KYC process involve?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">A passport or national ID, a recent address proof, and a short source-of-funds declaration. Verification is typically complete within 24 hours via our regulated KYC partner. Tokens are non-transferable to non-KYC'd wallets — enforced at the smart-contract level.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">05</span><span class="q-text">Can I sell my tokens before the term ends?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">Yes — the Mosaic secondary market launches in Q3 2026 and lets you list tokens at any price to other KYC'd buyers. Until then, tokens can be held or transferred peer-to-peer between approved wallets. Liquidity is improving but is not guaranteed.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">06</span><span class="q-text">What happens at the end of the property term?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">A token-weighted vote decides the exit: sale of the underlying property, refinancing, or a continuation vehicle. Sale proceeds are distributed in USDC pro-rata. The smart contract enforces the outcome — no manual gatekeeping.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">07</span><span class="q-text">What fees does Mosaic charge?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">A flat 1.25% annual management fee on net rental income, a 0.25% transfer fee on secondary-market trades, and a 5% performance fee on capital gains at exit. There are no entry fees, gas costs, or hidden FX spreads.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span class="q-num">08</span><span class="q-text">Which jurisdictions can invest?</span><span class="q-toggle"><span class="plus"></span></span></div>
+          <div class="faq-a"><div class="faq-a-inner">Mosaic accepts investors from over 90 countries — including the UAE, UK, EU, Canada, Australia, and most of the GCC. US persons are not currently supported pending Reg D framework. The full eligibility list is in the legal footer.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ FOOTER ============================================ -->
+<footer class="footer">
+  <div class="tiles-cluster footer-tiles" aria-hidden="true">
+    <span></span><span style="opacity:0.4"></span><span></span><span style="opacity:0.7"></span><span style="opacity:0.3"></span><span></span>
+    <span style="opacity:0.5"></span><span></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.4"></span><span style="opacity:0.7"></span>
+    <span></span><span style="opacity:0.5"></span><span style="opacity:0.3"></span><span></span><span style="opacity:0.6"></span><span></span>
+    <span style="opacity:0.7"></span><span></span><span style="opacity:0.4"></span><span style="opacity:0.6"></span><span></span><span style="opacity:0.3"></span>
+  </div>
+
+  <div class="container">
+    <div class="footer-newsletter">
+      <h2>The <em>Mosaic Letter.</em></h2>
+      <div class="form-block">
+        <p>A monthly note from Baku — new listings, market notes from the Caucasus and Türkiye, regulatory updates. No spam, unsubscribe in one click.</p>
+        <div class="footer-form">
+          <input type="email" placeholder="your@email.com" />
+          <button>Subscribe →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-brand">
+        <div class="wordmark"><span class="dot"></span> Mosaic</div>
+        <p>Tokenized real estate for the Caucasus &amp; Türkiye — fractional ownership, on-chain settlement, monthly USDC yield. Built in Baku.</p>
+        <div class="reg"><span class="badge">VARA</span> VASP-2024-0387</div>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#why">Why Mosaic</a></li>
+          <li><a href="#">Secondary market</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="#">Whitepaper</a></li>
+          <li><a href="#">Investor deck</a></li>
+          <li><a href="#">Risk framework</a></li>
+          <li><a href="#">Audit reports</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Telegram</a></li>
+          <li><a href="#">investors@mosaic.capital</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Mosaic Holdings DIFC Ltd. All rights reserved.</span>
+      <div class="links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Disclosures</a>
+        <a href="#">Cookie policy</a>
+      </div>
+    </div>
+
+    <div class="footer-disclaimer">
+      Mosaic Holdings DIFC Ltd is licensed by the Virtual Assets Regulatory Authority (VARA) under VASP license 2024-0387. Tokenized property interests are securities. Past performance is not a guarantee of future returns. Projected APYs are estimates based on stabilized rental income and may differ from actuals. Investing involves risk, including the possible loss of principal. This site is not an offer to sell securities in any jurisdiction where such an offer would be unlawful. US persons are not currently eligible. Please review the full risk disclosure on each property page before investing.
+    </div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll state
+const nav = document.getElementById('nav');
+const onScroll = () => {
+  if (window.scrollY > 60) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Reveal on scroll
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revealEls.forEach(el => io.observe(el));
+
+// Count-up stats
+const counters = document.querySelectorAll('.count');
+const countIo = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const target = parseFloat(el.dataset.target);
+    const duration = 1800;
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const v = target * eased;
+      // For 1-digit, allow 1 decimal during animation; show int at end
+      el.textContent = t < 1 ? (target < 10 ? v.toFixed(1) : Math.round(v)) : target;
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    countIo.unobserve(el);
+  });
+}, { threshold: 0.4 });
+counters.forEach(c => countIo.observe(c));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o => o.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// Subtle parallax on hero image
+const heroImg = document.querySelector('.hero-image');
+const heroSec = document.querySelector('.hero');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y < window.innerHeight) {
+    heroImg.style.transform = `translateY(${y * 0.25}px) scale(${1 + y * 0.0002})`;
+  }
+}, { passive: true });
+</script>
+
+</body>
+</html>

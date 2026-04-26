@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -l \"Fintech project.zip\")",
+      "Bash(unzip -o \"Fintech project.zip\" -d design_files)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(mv \"next.config.ts\" \"next.config.mjs\")",
+      "Read(//c/c/Users/oseym/Desktop/ADA/Year 4/Semestr 2/FinTech/website/**)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(npx tsc *)",
+      "Bash(echo \"===EXIT: $?\")",
+      "Bash(node -e ' *)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
